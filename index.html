@@ -46,7 +46,7 @@
       "url": "https://jaydaftari.github.io/",
       "name": "Jay Daftari — AI Engineer",
       "isPartOf": { "@id": "https://jaydaftari.github.io/#website" },
-      "dateModified": "2026-10-30T12:00:00-04:00",
+      "dateModified": "2026-12-30T15:26:00-05:00",
       "mainEntity": { "@id": "https://jaydaftari.github.io/#person" }
     },
     {
@@ -58,6 +58,12 @@
       "jobTitle": "AI Engineer",
       "email": "mailto:jd5829@nyu.edu",
       "homeLocation": { "@type": "Place", "name": "New York, NY, USA" },
+      "worksFor": {
+        "@type": "EmployeeRole",
+        "roleName": "AI Engineer",
+        "startDate": "2026-12-17",
+        "worksFor": { "@type": "Organization", "name": "Unchained Leader", "url": "https://unchainedleader.com/" }
+      },
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "New York University", "url": "https://engineering.nyu.edu/" },
         { "@type": "CollegeOrUniversity", "name": "Vellore Institute of Technology, Chennai", "url": "https://chennai.vit.ac.in/" },
@@ -524,6 +530,10 @@
     }
     .orig #experience .card-content > ul { grid-column: 1 / -1; }
   }
+  /* A role without bullet points needs only the divider above the dates. */
+  .orig #experience .card-summary .card-content { padding-bottom: 20px; }
+  .orig #experience .card-summary .card-content .row,
+  .orig #experience .card-summary .role { padding-bottom: 0; border-bottom: 0; }
   /* Experience on one screen: a rail of roles and the selected role's card */
   .orig #experience .xp { display: grid; grid-template-columns: minmax(250px, 32%) 1fr; gap: 28px; align-items: start; max-width: 1100px; }
   .xp-rail { display: flex; flex-direction: column; gap: 4px; }
@@ -542,8 +552,12 @@
   .orig #experience .xp-panels .card { max-width: none; margin: 0; }
   /* the page never outgrows the screen: a long role scrolls inside its card instead */
   @media (min-width: 960px) {
+    .xp-rail { max-height: calc(100svh - 160px); overflow-y: auto; overscroll-behavior: contain; }
     .orig #experience .xp-panels .card-content { max-height: calc(100vh - 250px); max-height: calc(100svh - 250px); overflow-y: auto; overscroll-behavior: contain; }
     .orig #experience .xp-panels .card ul li { line-height: 1.65; margin-bottom: 6px; }
+  }
+  @media (min-width: 960px) and (max-height: 800px) {
+    .xp-tab { padding-block: 4px; }
   }
   .xp-panels .card.is-on { animation: xp-in .35s ease; }
   @keyframes xp-in { from { opacity: 0; transform: translateY(6px); } }
@@ -1243,6 +1257,27 @@
       <div class="container">
 
         <!-- Latest Experience -->
+        <div id="exp-unchained-leader" class="card card-summary">
+          <div class="card-content">
+            <div class="row">
+              <div class="col s12 m2">
+                <a href="https://unchainedleader.com/" target="_blank" rel="noopener"><img alt="Unchained Leader logo"
+                    src="/assets/img/exp-unchained-leader-logo.png" class="responsive-img center-block" /></a>
+              </div>
+              <div class="col s12 m10">
+                <p>
+                  <span class="card-title"><a href="https://unchainedleader.com/" target="_blank" rel="noopener"
+                      class="teal-text hoverline">Unchained Leader</a></span>
+                </p>
+              </div>
+            </div>
+            <div class="role brown-text text-darken-2">AI Engineer</div>
+          </div>
+          <div class="card-action">
+            <span><time datetime="2026-12-17" title="December 17, 2026">Dec 2026</time> - Present</span>
+          </div>
+        </div>
+
         <div id="exp-lina" class="card">
           <div class="card-content">
             <div class="row">

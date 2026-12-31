@@ -11,7 +11,7 @@ I'm a Computer Science graduate student at **NYU** with 2+ years of experience a
 ## Sections
 
 - **About** — Background, skills overview
-- **Experience** — NYC DEP, NYU (Course Assistant), IDFC First Bank, VIT Research, Premware Services
+- **Experience** — Unchained Leader (AI Engineer), Lina Law, Wequity, Vicktoria AI, NYC DEP, NYU (Course Assistant), IDFC First Bank, VIT Research, Premware Services
 - **Projects** — Auto Safety (NYC Spark Hack winner), Jailbreaking Deep Models, LoRA Fine-Tuning, FOCAL, Music Recommendation, Embedded Sentry, Dexterity, Sportal, CluelessChef, FaceApp
 - **Publications** — Explainable AI for water quality (CEUR-WS) & Dynamic Phishing Safeguard (MDPI Electronics)
 - **Skills** — Python, C/C++, JS/TS, React, Flask, TensorFlow, PyTorch, AWS, Docker, Kubernetes & more
